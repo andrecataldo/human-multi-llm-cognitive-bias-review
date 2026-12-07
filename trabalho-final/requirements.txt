@@ -1,0 +1,1 @@
+# Dependências a definir e fixar após validação na TF-A3.2.

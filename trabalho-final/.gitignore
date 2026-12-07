@@ -1,0 +1,39 @@
+# Bloqueio de dados originais, derivados e resultados locais
+/data/raw/*
+!/data/raw/README.md
+/data/processed/*
+!/data/processed/README.md
+/results/*
+!/results/README.md
+
+# Bloqueio de artefatos tabulares e dumps até revisão explícita
+*.csv
+*.tsv
+*.parquet
+*.xlsx
+*.jsonl
+*.pkl
+*.pickle
+*.sqlite*
+*.zip
+*.tar.gz
+
+# Ambientes, segredos e caches
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.tmp
+
+# Notebooks/manuscritos/apresentações ainda não revisados
+/notebooks/*
+!/notebooks/README.md
+/manuscript/*
+!/manuscript/README.md
+/presentation/*
+!/presentation/README.md
