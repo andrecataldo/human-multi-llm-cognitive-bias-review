@@ -37,3 +37,7 @@ __pycache__/
 !/manuscript/README.md
 /presentation/*
 !/presentation/README.md
+
+# Backups temporários
+*.bak
+*.orig

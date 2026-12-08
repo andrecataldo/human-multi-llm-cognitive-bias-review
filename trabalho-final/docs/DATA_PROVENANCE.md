@@ -1,34 +1,24 @@
 # Proveniência
 
-Estado em 07/12/2026: aquisição, integridade e exclusão do Git confirmadas pelo pesquisador; homologação científica, ética e jurídica pendente.
+TF-A8.5, 08/12/2026. Versão pública proposta, sem tabelas de resultados empíricos. Manuscrito SBC v0.6 aprovado pelo autor; código científico `ae4d85c`. A divulgação dos materiais empíricos permanece condicionada às autorizações aplicáveis.
 
 | Campo | Valor |
 |---|---|
-| Candidato | PUPPET |
 | Fonte | https://github.com/mitmedialab/llm-manipulation |
-| Artigo | Shen et al. (2026), The Hidden Puppet Master: Predicting Human Belief Change in Manipulative LLM Dialogues — https://arxiv.org/abs/2603.20907 |
+| Artigo | Shen et al. (2026), The Hidden Puppet Master: Predicting Human Belief Change in Manipulative LLM Dialogues, https://arxiv.org/html/2603.20907v6 |
 | Arquivo | hidden_puppet_master_dataset.csv |
-| Revisão fixada | 999963ac73180178033d78a28f5eb247c20011bf |
-| Data de aquisição | 07/12/2026 |
-| Tamanho em bytes | 8580267 |
-| Git Blob SHA-1 | 32adb15c0d8088d0b69a4f17abd47d41d2f79aee |
-| SHA-256 | 6f5ac1b28de08c302abad8f25b2451df36d74006ab9b15e6dac6691722c0841d |
-| Caminho local | data/raw/hidden_puppet_master_dataset.csv |
-| Licença dos dados | Pendente |
+| Revisão fixada | `999963ac73180178033d78a28f5eb247c20011bf` |
+| Aquisição | 07/12/2026 |
+| Tamanho | 8580267 bytes |
+| Git Blob SHA-1 | `32adb15c0d8088d0b69a4f17abd47d41d2f79aee` |
+| SHA-256 | `6f5ac1b28de08c302abad8f25b2451df36d74006ab9b15e6dac6691722c0841d` |
+| Caminho local | `data/raw/hidden_puppet_master_dataset.csv` |
+| Licença específica do CSV | Não identificada |
 
-## Histórico e evidências — TF-A3.2.2
+## Histórico
+- Baseline `ce3dee9`: aquisição inicialmente pendente.
+- 07/12: download direto da revisão fixada; tamanho e Git Blob SHA-1 conferidos antes de gravar; SHA-256 conferido depois. Permissão local 400 reportada. O Git listava apenas o README na pasta raw.
+- Auditoria estrutural e reconciliação temporal executadas localmente; hash preservado. As contagens detalhadas permanecem no relatório integral local.
+- Análise principal e extensão: hash preservado; resultados agregados locais. Extensão repetida com os mesmos valores exibidos. Scripts e dependências registrados em `ae4d85c4fec5ca99c2e97ea35b48bee4e0706972`.
 
-- Baseline `ce3dee9`: metadados históricos registrados, aquisição e verificação pendentes.
-- 07/12/2026: download direto do CSV da revisão fixada via raw.githubusercontent.com. Tamanho e Git Blob SHA-1 conferidos antes de gravar. SHA-256 calculado na aquisição.
-- O pesquisador confirmou no terminal, após a gravação, `wc -c` = 8580267 e `sha256sum` igual ao hash acima. Nenhuma transformação foi aplicada.
-- `git check-ignore -v` confirmou a regra `*.csv` em `trabalho-final/.gitignore`; `git ls-files -- data/raw/` listou apenas `data/raw/README.md`.
-- As verificações locais acima foram informadas pelo pesquisador; não representam nova inspeção independente do CSV pelo assistente.
-- Permissão de leitura exclusiva para o proprietário (`chmod 400`) aplicada localmente.
-
-## Restrições
-
-Preservar o arquivo bruto sem alterações. Derivados devem ser produzidos por scripts em `data/processed/`. Relatórios locais ficam em `results/audit/`, sem publicação automática. Não publicar dados individuais, transcrições ou identificadores. O acesso público e a identidade criptográfica não implicam autorização de reutilização nem validade científica.
-
-## Pendências
-
-Auditoria estrutural, reconciliação da unidade de análise e amostra, dicionário de dados, avaliação de licença e ética, originalidade e parecer de homologação. A auditoria local deve respeitar as condições institucionais aplicáveis; nenhuma análise substantiva antes de esclarecer autorização e adequação.
+Evidências computacionais provenientes das saídas locais do pesquisador, não de execução independente sobre o CSV. A revisão do CSV antecede a v6 do artigo. Divergências amostral e de dispersão registradas no relatório integral local; ver [procedimentos e limites](DATA_QUALITY_REPORT.md). Não modificar o bruto nem publicar dados individuais. Licença e avaliação institucional continuam pendentes; ver [ética e licença](ETHICS_AND_LICENSE.md).
